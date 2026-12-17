@@ -15,7 +15,7 @@ hero:
       href: "#race"
       style: primary
     - label: "Get the WordPress plugin"
-      href: "https://github.com/bitcryptic-gw/mdf-analytics-wp"  # interim: switch to /for-site-owners/ when published
+      href: "https://github.com/bitcryptic-gw/mdf-analytics-wp"
       style: secondary
 
 unchanged:
@@ -74,24 +74,24 @@ paths:
     - title: "I run a website"
       body: "Install the WordPress plugin, turn on markdown, and see which agents read your pages. Its self-test checks it's working."
       linkLabel: "Get the plugin"
-      href: "https://github.com/bitcryptic-gw/mdf-analytics-wp"  # interim: switch to /for-site-owners/ when published
+      href: "https://github.com/bitcryptic-gw/mdf-analytics-wp"
       tone: blue
     - title: "I build agents"
-      body: "Send one header, read `/mdf.json`, and pay with any x402 client. Or plug in our MCP tool: it fetches markdown and shows what a page costs."
+      body: "Send one header, read `/mdf.json`, and pay with any x402 client. Or plug in our MCP tool: it fetches markdown, shows what a page costs, and can pay in USDC once you turn payments on (they're off by default)."
       linkLabel: "Get the MCP tool"
       href: "https://github.com/bitcryptic-gw/mdf-mcp-gateway"
       tone: plain
     - title: "I like reading specs"
       body: "MDF 0.3.1 is open, on GitHub. A validator checks any site against it in seconds."
       linkLabel: "Read the spec"
-      href: "https://github.com/bitcryptic-gw/mdf"  # interim: switch to /spec/ when published
+      href: "https://github.com/bitcryptic-gw/mdf"
       tone: orange
 
 running:
   heading: "Running today"
   items:
     - title: "mdf-demo.bitcryptic.com"
-      body: "The live demo: free pages, plus pages priced at 1 sat or 0.01 USDC."
+      body: "The live demo: free pages, plus pages priced from 1 sat or 0.01 USDC, including a 0.02 USDC / 20 sat dual-rail page and a 0.10 USDC token tier."
       href: "https://mdf-demo.bitcryptic.com"
     - title: "blog.bitcryptic.com"
       body: "Our blog. Free MDF site, served as markdown to agents that ask."
@@ -124,7 +124,6 @@ MDF is a small open standard. Your site hands AI agents a clean markdown page in
 the whole heavy web page, and, if you want, a price tag.
 
 - [See the difference](https://markdownfirst.com/#race)
-<!-- interim: switch to /for-site-owners/ when published -->
 - [Get the WordPress plugin](https://github.com/bitcryptic-gw/mdf-analytics-wp)
 
 ## Nothing changes for your visitors.
@@ -171,20 +170,21 @@ tokens** as markdown. That measurement is Cloudflare's, from Markdown for Agents
 
 - **I run a website.** Install the WordPress plugin, turn on markdown, and see which
   agents read your pages. Its self-test checks it's working.
-  <!-- interim: switch to /for-site-owners/ when published -->
   [Get the plugin](https://github.com/bitcryptic-gw/mdf-analytics-wp).
 - **I build agents.** Send one header, read `/mdf.json`, and pay with any x402 client. Or
-  plug in our MCP tool: it fetches markdown and shows what a page costs.
+  plug in our MCP tool: it fetches markdown, shows what a page costs, and can pay in USDC
+  once you turn payments on (they're off by default).
   [Get the MCP tool](https://github.com/bitcryptic-gw/mdf-mcp-gateway), or
   [point an agent at the demo](https://mdf-demo.bitcryptic.com).
 - **I like reading specs.** MDF 0.3.1 is open, on GitHub. A validator checks any site
-  against it in seconds. <!-- interim: switch to /spec/ when published -->
+  against it in seconds.
   [Read the spec](https://github.com/bitcryptic-gw/mdf).
 
 ## Running today
 
 - [mdf-demo.bitcryptic.com](https://mdf-demo.bitcryptic.com): the live demo, with free
-  pages plus pages priced at 1 sat or 0.01 USDC.
+  pages plus pages priced from 1 sat or 0.01 USDC, including a 0.02 USDC / 20 sat
+  dual-rail page and a 0.10 USDC token tier.
 - [blog.bitcryptic.com](https://blog.bitcryptic.com): our blog, a free MDF site served as
   markdown to agents that ask.
 - [prooflines.org](https://prooflines.org/monad/): ProofLines: off-node Monad network
